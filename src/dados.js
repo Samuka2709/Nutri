@@ -15,8 +15,8 @@ const demo = {
   robots: '',
   seoTitle: 'Marina Alves | Nutricionista em Ilhéus',
   seoDesc: 'Marina Alves, nutricionista em Ilhéus, Bahia. Atendimento nutricional individualizado, presencial e online, que considera sua rotina, suas necessidades e seus objetivos.',
-  dominio: 'samuka2709.github.io/Nutri',
-  ogImage: 'img/og-nutricao.png',
+  dominio: 'nutri-xi-self.vercel.app',
+  ogImage: 'img/og-nutricao.jpg',
   favicon: 'img/favicon-demo.svg',
   appleIcon: 'img/apple-touch-icon-demo.png',
 
