@@ -68,7 +68,7 @@ const render = (tpl, d) => {
   return html;
 };
 
-const tpl = fs.readFileSync(path.join(ROOT, 'src', 'pagina.html'), 'utf8');
+const tpl = fs.readFileSync(path.join(ROOT, 'src', 'pagina.html'), 'utf8').replace(/\r\n/g, '\n');
 fs.writeFileSync(path.join(ROOT, 'index.html'), render(tpl, demo));
 fs.writeFileSync(path.join(ROOT, 'index-modelo.html'), render(tpl, modelo));
 console.log('✓ index.html e index-modelo.html gerados a partir de src/');

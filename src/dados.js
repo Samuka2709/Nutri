@@ -31,7 +31,7 @@ const demo = {
   modalidadePresencial: 'Presencial no Centro de Ilhéus', modalidadeOnline: 'Online para todo o Brasil',
   modalidades: ['Presencial', 'Online'],
   sla: 'Respondo em até 1 dia útil.',
-  filosofia: 'Comer bem não é seguir regras perfeitas. É encontrar o que faz sentido para você.',
+  filosofia: 'Comer bem não é seguir regras. É encontrar o que faz sentido para você.',
   fotoConsultorioAlt: 'Sala de atendimento clara, com mesa de madeira e planta',
 
   bio: [
