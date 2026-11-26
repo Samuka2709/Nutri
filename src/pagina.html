@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+{{AVISO_MODELO}}
+  <title>{{seoTitle}}</title>
+  <meta name="description" content="{{seoDesc}}">
+  <link rel="canonical" href="https://{{dominio}}/">
+  <meta name="theme-color" content="#F4EFE7">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="{{nomeTxt}} | Nutricionista">
+  <meta property="og:title" content="{{seoTitle}}">
+  <meta property="og:description" content="Atendimento nutricional individualizado, que considera sua rotina, suas necessidades e seus objetivos.">
+  <meta property="og:url" content="https://{{dominio}}/">
+  <meta property="og:image" content="https://{{dominio}}/{{ogImage}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Foto de {{nomeTxt}}, nutricionista">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{seoTitle}}">
+  <meta name="twitter:image" content="https://{{dominio}}/{{ogImage}}">
+
+  <link rel="icon" href="{{favicon}}" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{appleIcon}}">
+
+  <!-- Fontes no próprio site; fotos de EXEMPLO servidas pelo Unsplash -->
+  <link rel="preload" href="fonts/cormorant-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+{{JSONLD}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ícones (traço fino) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0Z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-video" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ HEADER E MENU ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">{{iniciais}}</span>
+        <span class="brand-text">
+          <span class="brand-name">{{nome}}</span>
+          <span class="brand-role">Nutricionista</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <div class="nav-backdrop" data-nav-close></div>
+        <div class="nav-panel" id="nav-panel">
+          <div class="nav-panel-head">
+            <span class="label">Menu</span>
+            <button class="nav-close" type="button" aria-label="Fechar menu" data-nav-close><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+          </div>
+          <ul class="nav-list">
+            <li><a class="nav-link" href="#inicio"><span class="nav-num">01</span>Início</a></li>
+            <li><a class="nav-link" href="#areas"><span class="nav-num">02</span>Áreas</a></li>
+            <li><a class="nav-link" href="#atendimentos"><span class="nav-num">03</span>Atendimentos</a></li>
+            <li><a class="nav-link" href="#sobre"><span class="nav-num">04</span>Sobre mim</a></li>
+            <li><a class="nav-link" href="#faq"><span class="nav-num">05</span>Dúvidas</a></li>
+            <li><a class="nav-link" href="#contato"><span class="nav-num">06</span>Contato</a></li>
+          </ul>
+          <div class="nav-extras">
+            <a class="btn btn-gold btn-block" href="#contato" data-wa>Agende sua consulta</a>
+            <p class="label">{{crn}} <span aria-hidden="true">·</span> {{cidadeUF}}</p>
+          </div>
+        </div>
+      </nav>
+
+      <a class="btn btn-dark header-cta" href="#contato" data-wa>Agende sua consulta</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Abrir menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="container">
+        <div class="hero-top">
+          <p class="label">{{cidadeLabel}}</p>
+          <p class="label"><svg class="star" aria-hidden="true"><use href="#i-star"/></svg>{{crn}}</p>
+        </div>
+
+        <div class="hero-grid">
+          <p class="hero-word" aria-hidden="true">NUTRIÇÃO</p>
+
+          <figure class="hero-person">
+            <!-- [PREENCHER: foto] Foto da profissional RECORTADA (PNG/WebP com fundo transparente), rosto e ombros -->
+            <img src="img/hero-recorte-1000.webp" srcset="img/hero-recorte-600.webp 600w, img/hero-recorte-1000.webp 1000w" sizes="(min-width: 1024px) 560px, 80vw" width="1000" height="1349" fetchpriority="high" alt="Foto de {{nomeTxt}}, nutricionista">
+            <div class="hero-badge" aria-hidden="true">
+              <svg viewBox="0 0 150 150">
+                <defs><path id="badge-circle" d="M75 75m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs>
+                <g class="badge-spin"><text class="badge-ring"><textPath href="#badge-circle">Nutrição · Saúde · Bem-estar · Escuta ·</textPath></text></g>
+                <text class="badge-initial" x="75" y="86" text-anchor="middle">{{inicial}}</text>
+                <use class="badge-star" href="#i-star" x="104" y="104" width="10" height="10"/>
+              </svg>
+            </div>
+          </figure>
+
+          <div class="hero-copy">
+            <p class="label hero-kicker">Nutrição clínica e comportamento alimentar</p>
+            <h1 class="hero-title" id="hero-titulo">Escolhas<br>conscientes</h1>
+            <div class="hero-rule" aria-hidden="true"></div>
+            <p class="hero-lead">Uma relação mais equilibrada com a alimentação começa com escolhas conscientes. Conheça uma abordagem individualizada, que considera sua rotina, suas necessidades e seus objetivos.</p>
+            <div class="hero-actions">
+              <a class="btn btn-dark" href="#contato" data-wa>Agende sua consulta</a>
+              <a class="link-arrow" href="#sobre">Conheça meu trabalho <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <p class="hero-sign">{{assinatura}}<small>{{crn}}</small></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ÁREAS DE ATUAÇÃO (faixa escura) ============ -->
+    <section class="section works dark" id="areas" aria-labelledby="areas-titulo">
+      <div class="container">
+        <div class="band-head">
+          <h2 class="label label--ouro" id="areas-titulo">Áreas de atuação</h2>
+          <span class="rule" aria-hidden="true"></span>
+          <a class="link-arrow" href="#atendimentos">Ver atendimentos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <!-- Use somente as áreas em que a profissional atua de fato -->
+        <ul class="posters stagger">
+{{POSTERS}}
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ ATENDIMENTOS · COMO FUNCIONA · CITAÇÃO ============ -->
+    <section class="section" id="atendimentos" aria-label="Atendimentos e como funciona">
+      <div class="container split">
+        <div>
+          <h2 class="label label--ouro col-head">Atendimentos</h2>
+          <ul class="services stagger">
+{{SERVICES}}
+          </ul>
+          <a class="btn btn-line services-cta" href="#contato" data-wa data-servico="atendimentos">Solicitar informações</a>
+        </div>
+
+        <div>
+          <h2 class="label label--ouro col-head">Como funciona</h2>
+          <ol class="process stagger">
+{{PROCESS}}
+          </ol>
+        </div>
+
+        <figure class="quote-photo reveal">
+          <img src="https://images.unsplash.com/photo-1706565029539-d09af5896340?auto=format&fit=crop&q=70&w=900&ar=4:5" srcset="https://images.unsplash.com/photo-1706565029539-d09af5896340?auto=format&fit=crop&q=70&w=600&ar=4:5 600w, https://images.unsplash.com/photo-1706565029539-d09af5896340?auto=format&fit=crop&q=70&w=900&ar=4:5 900w, https://images.unsplash.com/photo-1706565029539-d09af5896340?auto=format&fit=crop&q=70&w=1300&ar=4:5 1300w" sizes="(min-width: 1100px) 36vw, (min-width: 768px) 92vw, 92vw" width="900" height="1125" loading="lazy" alt="Retrato de {{nomeTxt}}">
+          <blockquote>
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>{{filosofia}}</p>
+            <cite>{{iniciaisPontos}}</cite>
+          </blockquote>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MIM (faixa escura) ============ -->
+    <section class="section dark" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container about-grid">
+        <figure class="about-photo reveal">
+          <!-- [PREENCHER: foto] Foto da profissional ou do consultório -->
+          <img src="https://images.unsplash.com/photo-1593853814555-6951885ffa63?auto=format&fit=crop&q=70&w=900&ar=4:5" srcset="https://images.unsplash.com/photo-1593853814555-6951885ffa63?auto=format&fit=crop&q=70&w=500&ar=4:5 500w, https://images.unsplash.com/photo-1593853814555-6951885ffa63?auto=format&fit=crop&q=70&w=900&ar=4:5 900w" sizes="(min-width: 1024px) 34vw, 90vw" width="900" height="1125" loading="lazy" alt="{{fotoConsultorioAlt}}">
+          <figcaption class="label">O consultório <span aria-hidden="true">·</span> {{bairroCidade}}</figcaption>
+        </figure>
+        <div class="about-text">
+          <p class="label label--ouro">Sobre mim</p>
+          <h2 class="h2" id="sobre-titulo">Prazer, sou <em>{{nome}}.</em></h2>
+          <div class="prose">
+{{BIO}}
+          </div>
+          <ol class="timeline" aria-label="Formação e trajetória">
+{{TIMELINE}}
+          </ol>
+          <ul class="pillars" aria-label="Minha abordagem">
+            <li><h3>Atendimento individualizado</h3><p>Orientações pensadas para a sua realidade, e não modelos prontos.</p></li>
+            <li><h3>Escuta e acolhimento</h3><p>Espaço respeitoso para falar sobre a sua relação com a comida.</p></li>
+            <li><h3>Base científica</h3><p>Condutas fundamentadas na ciência da Nutrição.</p></li>
+            <li><h3>Sua rotina em conta</h3><p>Horários, preferências e necessidades fazem parte do plano.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PERGUNTAS FREQUENTES ============ -->
+    <section class="section" id="faq" aria-labelledby="faq-titulo">
+      <div class="container faq-grid">
+        <div class="faq-aside">
+          <p class="label label--ouro">Dúvidas</p>
+          <h2 class="h2" id="faq-titulo" style="margin-top:1rem">Perguntas <em>frequentes</em></h2>
+          <p class="section-intro">Não encontrou o que procurava? Mande uma mensagem.</p>
+          <a class="link-arrow" href="#contato" data-wa>Falar no WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="faq-list">
+{{FAQ}}
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section contact" id="contato" aria-labelledby="contato-titulo">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="label label--ouro">Contato</p>
+          <h2 class="h2" id="contato-titulo">Vamos <em>conversar?</em></h2>
+          <p class="section-intro">Entre em contato para conhecer as possibilidades de atendimento e esclarecer suas dúvidas.</p>
+          <a class="btn btn-dark" href="#contato" data-wa><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar pelo WhatsApp</a>
+{{MAPA}}
+        </div>
+
+        <div class="form-card">
+          <!-- Envio: monta a mensagem e abre o WhatsApp (js/main.js). Alternativa Formspree comentada lá. -->
+          <form class="contact-form" id="form-contato" novalidate>
+            <h3 class="form-title">Envie uma mensagem</h3>
+            <p class="form-hint">Ao enviar, a mensagem abre no WhatsApp para você confirmar.</p>
+            <div class="field">
+              <label for="f-nome">Nome</label>
+              <input id="f-nome" name="nome" type="text" autocomplete="name" required aria-describedby="e-nome">
+              <p class="field-error" id="e-nome"></p>
+            </div>
+            <div class="field">
+              <label for="f-contato">E-mail ou telefone</label>
+              <input id="f-contato" name="contato" type="text" autocomplete="email" inputmode="email" required aria-describedby="e-contato">
+              <p class="field-error" id="e-contato"></p>
+            </div>
+            <div class="field">
+              <label for="f-modalidade">Modalidade de interesse</label>
+              <select id="f-modalidade" name="modalidade" required aria-describedby="e-modalidade">
+                <option value="">Selecione</option>
+{{MODALIDADES}}
+              </select>
+              <p class="field-error" id="e-modalidade"></p>
+            </div>
+            <div class="field">
+              <label for="f-msg">Mensagem <span class="optional">(opcional)</span></label>
+              <textarea id="f-msg" name="mensagem" rows="4"></textarea>
+            </div>
+            <p class="form-alert"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg><span>Não envie exames, diagnósticos ou outras informações de saúde por este formulário.</span></p>
+            <div class="field field--check">
+              <input id="f-consent" name="consentimento" type="checkbox" required aria-describedby="e-consent">
+              <label for="f-consent">Concordo com o uso dos meus dados para retorno do contato, conforme a <a href="politica-de-privacidade.html">Política de Privacidade</a>.</label>
+              <p class="field-error" id="e-consent"></p>
+            </div>
+            <button class="btn btn-dark btn-block" type="submit">Enviar mensagem</button>
+            <p class="form-sla">{{sla}}</p>
+            <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="site-footer dark">
+    <div class="container footer-grid">
+      <div class="footer-call">
+        <p>Vamos cuidar<br>da sua<br>alimentação?</p>
+        <svg class="star" aria-hidden="true"><use href="#i-star"/></svg>
+      </div>
+      <div class="footer-col">
+        <p class="label">Contato</p>
+        <ul>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg><a href="#contato" data-wa>WhatsApp</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><a href="{{emailHref}}">{{email}}</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg><a href="{{instagramHref}}">{{instagram}}</a></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><address>{{bairroCidade}}</address></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="label">Atendimento</p>
+        <ul>
+          <!-- Horário: data-dias (1=seg ... 6=sáb, 0=dom) e data-horas (início-fim, horário de Brasília) controlam o aviso "Atendendo agora" -->
+          <li class="hours" data-dias="{{horarioDias}}" data-horas="{{horarioHoras}}"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span class="hours-text"><span>{{horario}}</span><span class="open-status" hidden></span></span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg><span>{{modalidadePresencial}}</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg><span>{{modalidadeOnline}}</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg><span>{{nomeCompleto}} <span aria-hidden="true">·</span> {{crn}}</span></li>
+        </ul>
+      </div>
+      <p class="footer-mono" aria-hidden="true"><span>{{monoA}}</span><span class="slash"></span><span>{{monoB}}</span></p>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> {{nome}}. Todos os direitos reservados.</p>
+      <div class="footer-bottom-links">
+{{LINK_ARTIGO}}
+        <a href="politica-de-privacidade.html">Política de Privacidade</a>
+        <a href="#inicio">Voltar ao topo <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
+      </div>
+    </div>
+{{AVISO_DEMO}}
+  </footer>
+
+  <a class="wa-float" href="#contato" data-wa aria-label="Conversar pelo WhatsApp">
+    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+    <span class="wa-tip" aria-hidden="true">Posso ajudar?</span>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

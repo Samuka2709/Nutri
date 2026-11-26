@@ -17,17 +17,23 @@ Não publique a demo como se fosse o site de uma profissional real.
 5. Em `js/main.js`, preencha `CONFIG.whatsapp` e `CONFIG.nome`.
 
 
-## Editando o visual (importante)
+## Como editar (importante)
 
-O CSS fica **embutido** dentro das páginas para o site abrir mais rápido no celular.
-Edite sempre `css/style.css` e depois rode:
+A página inicial é gerada a partir de `src/`:
+
+- **Textos e dados da profissional:** `src/dados.js`. O bloco `demo` alimenta `index.html`; o bloco `modelo` alimenta `index-modelo.html`.
+- **Estrutura da página:** `src/pagina.html`.
+- **Visual:** `css/style.css` (bege, preto e dourado; fontes Cormorant Garamond e Manrope em `fonts/`).
+
+Depois de editar, rode:
 
 ```bash
 node build.js
 ```
 
-O script copia o CSS (minificado) para `index.html`, `index-modelo.html` e `politica-de-privacidade.html`. Não edite o bloco `<style>` dentro dos HTML: ele é sobrescrito.
-As fontes (Fraunces e Manrope, licença OFL) ficam em `fonts/`.
+Não edite `index.html` nem `index-modelo.html` diretamente: eles são sobrescritos pelo build.
+
+**Foto do hero:** precisa ser recortada (fundo transparente), em `img/hero-recorte-600.webp` e `img/hero-recorte-1000.webp`.
 
 # Pendências: o que a profissional precisa enviar
 
